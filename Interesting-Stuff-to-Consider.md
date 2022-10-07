@@ -9,4 +9,4 @@
 * [Zodios](https://github.com/ecyrbe/zodios)
 
 ### PWA related
-* [sharp](https://github.com/lovell/sharp) to supply one app-icon to generate all needed icons
+* [sharp](https://github.com/lovell/sharp) to generate all needed icons with one app-icon supplied
