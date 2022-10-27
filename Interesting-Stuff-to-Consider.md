@@ -8,7 +8,7 @@
 * [trpc.io](https://github.com/trpc/trpc)
 * [Zodios](https://github.com/ecyrbe/zodios)
 
-### TypeChecking
+### Type Checking
 * [TypeRunner](https://github.com/marcj/TypeRunner?ck_subscriber_id=1694133724)
 
 ### PWA related
