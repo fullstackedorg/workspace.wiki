@@ -14,3 +14,6 @@
 ### PWA related
 * [sharp](https://github.com/lovell/sharp) to generate all needed icons with one app-icon supplied
 * [Google Advance Web App Fund](https://developer.chrome.com/blog/advanced-web-apps-fund/)
+
+### Private Registery for create-fullstacked templates
+* [Verdaccio](https://github.com/verdaccio/verdaccio)
