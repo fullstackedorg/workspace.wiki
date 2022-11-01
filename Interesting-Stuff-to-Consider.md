@@ -1,9 +1,6 @@
 ### Docker related
 * [Docker-modem](https://github.com/apocas/docker-modem)
 
-### Auto Generation of Certificate
-* [Greenlock](https://git.rootprojects.org/root/greenlock.js.git)
-
 ### Typesafe related
 * [trpc.io](https://github.com/trpc/trpc)
 * [Zodios](https://github.com/ecyrbe/zodios)
