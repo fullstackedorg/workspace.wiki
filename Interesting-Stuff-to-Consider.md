@@ -14,3 +14,6 @@
 
 ### Private Registery for create-fullstacked templates
 * [Verdaccio](https://github.com/verdaccio/verdaccio)
+
+### CSS related (visual editor)
+* [vivid](https://vivid.lol)
